@@ -1,0 +1,1 @@
+generatorConfig.xml 生成mybatis代码
